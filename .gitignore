@@ -1,0 +1,5 @@
+*.log
+*.env
+.env
+local-notes.txt
+screenshots-raw/
